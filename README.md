@@ -4,7 +4,7 @@
 
 A curated list of resources on business-to-agent (B2A) commerce: how companies make product data, checkout, payments, identity, and support usable by AI agents acting for customers.
 
-B2A here means **business-to-agent**, not business-to-administration. The term describes the business side of agentic commerce. A person or a company sets the budget and constraints; an AI agent searches, compares, and completes the purchase. The seller's direct counterpart is software, not a browser session.
+B2A here means **business-to-agent**. It describes the business side of agentic commerce. A person or a company sets the budget and constraints; an AI agent searches, compares, and completes the purchase. The seller's direct counterpart is software, not a browser session.
 
 Inclusion criteria: links must resolve, and each entry must document a B2A mechanism, a protocol, a merchant integration, or measured adoption. Vendor documentation is allowed when it describes a real product or specification. Pure SEO posts are excluded.
 
@@ -44,8 +44,6 @@ B2A (business-to-agent) is a sales model in which the buyer is an AI agent actin
 The model is not limited to retail. It also covers travel booking, corporate procurement, SaaS subscriptions, and pay-per-call APIs. The common thread is an agent authorized to compare options and commit a transaction on someone else's behalf.
 
 Stripe separates agentic commerce into three paths: **B2A** (sell through third-party AI surfaces such as ChatGPT or Perplexity), **A2C** (run a branded agent on your own site or app), and **A2A** (let autonomous purchasing agents transact with each other, for example recurring replenishment). This list focuses on B2A.
-
-The abbreviation has an older meaning: business-to-administration, or company-to-government transactions. In formal documents, spell out "business-to-agent" to avoid ambiguity.
 
 ## How it differs from B2C and B2B
 
