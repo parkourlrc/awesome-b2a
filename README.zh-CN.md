@@ -95,6 +95,7 @@ Stripe 把智能体商务分成三条路径：**B2A**（接入 ChatGPT、Perplex
 - [Shopify：Agentic commerce 开发者文档](https://shopify.dev/docs/agents) — Shop MCP 支持商品搜索、购物车、结账和订单历史；需要平台自己管理买家身份时，也可以直接接 UCP。
 - [OpenAI：Commerce 文档](https://developers.openai.com/commerce) — ACP 商家文档：商品 Feed、结账会话、订单 Webhook 和支付委托。
 - [Stripe：Agentic Commerce 文档](https://docs.stripe.com/agentic-commerce) — Shared Payment Token、Order Intents API 和 agent-ready checkout。可与 ACP、UCP 以及兼容的支付服务商配合。
+- [Brand Design Ltd.：bd-commerce/1](https://branddesign.host/commerce/v1/manifest) — 面向 Agent 下单和支付的直连 REST 接口，提供公开的 manifest 和 OpenAPI 3.0 描述。Agent 可自行注册，每个请求都用 HMAC-SHA256 签名；下单和支付要求 Agent 通过其开发方域名的验证，Agent 自有域名上的 DNS TXT 记录还可以设定所有者的消费上限。
 
 ## 支付、身份与风控
 

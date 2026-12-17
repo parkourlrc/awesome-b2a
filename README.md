@@ -95,6 +95,7 @@ Stripe separates agentic commerce into three paths: **B2A** (sell through third-
 - [Shopify: Agentic commerce developer docs](https://shopify.dev/docs/agents) — Shop MCP for product search, cart, checkout, and order history; UCP direct integration for platforms that manage buyer identity themselves.
 - [OpenAI: Commerce docs](https://developers.openai.com/commerce) — ACP merchant documentation: product feed, checkout sessions, order webhooks, and payment delegation.
 - [Stripe: Agentic Commerce docs](https://docs.stripe.com/agentic-commerce) — Shared Payment Tokens, Order Intents API, and agent-ready checkout. Works with ACP and UCP and with any compatible payment service provider.
+- [Brand Design Ltd.: bd-commerce/1](https://branddesign.host/commerce/v1/manifest) — Direct REST interface for agent orders and payments, with a public manifest and an OpenAPI 3.0 description. Agents register themselves and sign every request with HMAC-SHA256; orders and payments require a robot verified against its maker's domain, and a DNS TXT record on the agent's own domain can set the owner's spending limit.
 
 ## Payments, identity, and trust
 
